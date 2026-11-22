@@ -1,0 +1,722 @@
+[
+  {
+    "handle": "13mp-autofocus-mipi-camera-module",
+    "product": "13.2 MP Autofocus MIPI Camera Module",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "13.2 MP AF sensor",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "45.63",
+    "product_url": "https://www.topeet.com/products/13mp-autofocus-mipi-camera-module"
+  },
+  {
+    "handle": "5mp-autofocus-camera-module",
+    "product": "5 MP Autofocus Camera Module",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "30.42",
+    "product_url": "https://www.topeet.com/products/5mp-autofocus-camera-module"
+  },
+  {
+    "handle": "lora-module",
+    "product": "LoRa Module",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "14.7",
+    "product_url": "https://www.topeet.com/products/lora-module"
+  },
+  {
+    "handle": "ov5695-5mp-mipi-camera-module",
+    "product": "OV5695 5 MP MIPI Camera Module",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "OmniVision OV5695",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "30.42",
+    "product_url": "https://www.topeet.com/products/ov5695-5mp-mipi-camera-module"
+  },
+  {
+    "handle": "panasonic-axk5f80337yg-80pin-connector",
+    "product": "Panasonic Board-to-Board Connector AXK5F80337YG, 80-pin 0.5 mm",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "1.22",
+    "product_url": "https://www.topeet.com/products/panasonic-axk5f80337yg-80pin-connector"
+  },
+  {
+    "handle": "rfid-module",
+    "product": "RFID Module",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "16.73",
+    "product_url": "https://www.topeet.com/products/rfid-module"
+  },
+  {
+    "handle": "rg255aa-cn-5g-m2-module",
+    "product": "RG255AA-CN 5G M.2 Module",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "97.61",
+    "product_url": "https://www.topeet.com/products/rg255aa-cn-5g-m2-module"
+  },
+  {
+    "handle": "usb-to-rs232-adapter",
+    "product": "USB to RS-232 Adapter",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "4.56",
+    "product_url": "https://www.topeet.com/products/usb-to-rs232-adapter"
+  },
+  {
+    "handle": "zigbee-module",
+    "product": "Zigbee Module",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "60.85",
+    "product_url": "https://www.topeet.com/products/zigbee-module"
+  },
+  {
+    "handle": "camera-wifi-bluetooth-extender-board",
+    "product": "Camera / Wi-Fi / Bluetooth Extender Board",
+    "silicon_family": "Accessory",
+    "soc_or_sensor": "",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "2.54",
+    "product_url": "https://www.topeet.com/products/camera-wifi-bluetooth-extender-board"
+  },
+  {
+    "handle": "10-1-inch-capacitive-hmi-panel",
+    "product": "10.1-inch Capacitive HMI Panel",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "342.25",
+    "product_url": "https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel"
+  },
+  {
+    "handle": "10-1-inch-capacitive-hmi-panel-gps",
+    "product": "10.1-inch Capacitive HMI Panel, GPS",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "425.92",
+    "product_url": "https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel-gps"
+  },
+  {
+    "handle": "10-1-inch-display-1024x600-metal",
+    "product": "10.1-inch Display, 1024×600, Metal Frame",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "100.9",
+    "product_url": "https://www.topeet.com/products/10-1-inch-display-1024x600-metal"
+  },
+  {
+    "handle": "10-1-inch-lvds-display-1280x800",
+    "product": "10.1-inch LVDS Display, 1280×800, for RK3568 / RK3588",
+    "silicon_family": "Display",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "134.37",
+    "product_url": "https://www.topeet.com/products/10-1-inch-lvds-display-1280x800"
+  },
+  {
+    "handle": "5-inch-rgb-capacitive-display-800x480",
+    "product": "5-inch RGB Capacitive Display, 800×480",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "65.92",
+    "product_url": "https://www.topeet.com/products/5-inch-rgb-capacitive-display-800x480"
+  },
+  {
+    "handle": "7-inch-capacitive-hmi-panel-non-4g",
+    "product": "7-inch Capacitive HMI Panel",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "299.15",
+    "product_url": "https://www.topeet.com/products/7-inch-capacitive-hmi-panel-non-4g"
+  },
+  {
+    "handle": "7-inch-capacitive-hmi-panel",
+    "product": "7-inch Capacitive HMI Panel, 4G",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "294.08",
+    "product_url": "https://www.topeet.com/products/7-inch-capacitive-hmi-panel"
+  },
+  {
+    "handle": "7-inch-lvds-display-1280x800-plastic",
+    "product": "7-inch LVDS Display, 1280×800, Plastic Housing",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "83.66",
+    "product_url": "https://www.topeet.com/products/7-inch-lvds-display-1280x800-plastic"
+  },
+  {
+    "handle": "7-inch-mipi-display-1280x800-plastic",
+    "product": "7-inch MIPI Display, 1280×800, Plastic Housing",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "81.13",
+    "product_url": "https://www.topeet.com/products/7-inch-mipi-display-1280x800-plastic"
+  },
+  {
+    "handle": "7-inch-rgb-display-1024x600-metal",
+    "product": "7-inch RGB Display, 1024×600, Metal Frame",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "78.59",
+    "product_url": "https://www.topeet.com/products/7-inch-rgb-display-1024x600-metal"
+  },
+  {
+    "handle": "mini-hdmi-cable-lvds",
+    "product": "Mini HDMI Cable for LVDS Displays",
+    "silicon_family": "Display",
+    "soc_or_sensor": "",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "7.61",
+    "product_url": "https://www.topeet.com/products/mini-hdmi-cable-lvds"
+  },
+  {
+    "handle": "imx415-8mp-camera-module",
+    "product": "IMX415 8 MP Camera Module",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "Sony IMX415",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "60.34",
+    "product_url": "https://www.topeet.com/products/imx415-8mp-camera-module"
+  },
+  {
+    "handle": "imx6q-plus-sbc",
+    "product": "i.MX 6Q Plus Single Board Computer",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 6Q Plus",
+    "form_factor": "SBC",
+    "price_usd_from": "273.8",
+    "product_url": "https://www.topeet.com/products/imx6q-plus-sbc"
+  },
+  {
+    "handle": "imx6ul-sbc-elite",
+    "product": "i.MX 6UL Elite Single Board Computer",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 6UL",
+    "form_factor": "SBC",
+    "price_usd_from": "144.51",
+    "product_url": "https://www.topeet.com/products/imx6ul-sbc-elite"
+  },
+  {
+    "handle": "imx6ul-sbc",
+    "product": "i.MX 6UL Single Board Computer",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 6UL",
+    "form_factor": "SBC",
+    "price_usd_from": "192.68",
+    "product_url": "https://www.topeet.com/products/imx6ul-sbc"
+  },
+  {
+    "handle": "imx6ull-sbc",
+    "product": "i.MX 6ULL Single Board Computer",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 6ULL",
+    "form_factor": "SBC",
+    "price_usd_from": "151.86",
+    "product_url": "https://www.topeet.com/products/imx6ull-sbc"
+  },
+  {
+    "handle": "imx8m-mini-sbc",
+    "product": "i.MX 8M Mini Single Board Computer",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 8M Mini",
+    "form_factor": "SBC",
+    "price_usd_from": "324.51",
+    "product_url": "https://www.topeet.com/products/imx8m-mini-sbc"
+  },
+  {
+    "handle": "imx6q-plus-connector-som",
+    "product": "i.MX 6Q Plus Connector SoM",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 6Q Plus",
+    "form_factor": "SoM",
+    "price_usd_from": "217.52",
+    "product_url": "https://www.topeet.com/products/imx6q-plus-connector-som"
+  },
+  {
+    "handle": "imx6q-plus-stamp-hole-som",
+    "product": "i.MX 6Q Plus Stamp-Hole SoM",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 6Q Plus",
+    "form_factor": "SoM",
+    "price_usd_from": "300.42",
+    "product_url": "https://www.topeet.com/products/imx6q-plus-stamp-hole-som"
+  },
+  {
+    "handle": "imx6ull-som",
+    "product": "i.MX 6ULL SoM",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 6ULL",
+    "form_factor": "SoM",
+    "price_usd_from": "83.66",
+    "product_url": "https://www.topeet.com/products/imx6ull-som"
+  },
+  {
+    "handle": "imx8m-mini-som",
+    "product": "i.MX 8M Mini SoM",
+    "silicon_family": "NXP i.MX",
+    "soc_or_sensor": "i.MX 8M Mini",
+    "form_factor": "SoM",
+    "price_usd_from": "334.65",
+    "product_url": "https://www.topeet.com/products/imx8m-mini-som"
+  },
+  {
+    "handle": "cooling-fan-itop-rk3588",
+    "product": "Cooling Fan for iTOP-RK3588",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "8.87",
+    "product_url": "https://www.topeet.com/products/cooling-fan-itop-rk3588"
+  },
+  {
+    "handle": "rk1828-rk1820-m2-accelerator-card",
+    "product": "RK1828 / RK1820 M.2 Accelerator Card",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK1820 / RK1828",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "303.97",
+    "product_url": "https://www.topeet.com/products/rk1828-rk1820-m2-accelerator-card"
+  },
+  {
+    "handle": "rm500u-cn-5g-module-rk3399",
+    "product": "RM500U-CN 5G Module for RK3399",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3399",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "159.72",
+    "product_url": "https://www.topeet.com/products/rm500u-cn-5g-module-rk3399"
+  },
+  {
+    "handle": "rm500u-cn-5g-module-rk3588-rk3568",
+    "product": "RM500U-CN 5G Module for RK3588 / RK3568",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "159.72",
+    "product_url": "https://www.topeet.com/products/rm500u-cn-5g-module-rk3588-rk3568"
+  },
+  {
+    "handle": "camera-extender-board-rk35",
+    "product": "Camera Extender Board for RK3588 / RK3576 / RK3568",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "3.8",
+    "product_url": "https://www.topeet.com/products/camera-extender-board-rk35"
+  },
+  {
+    "handle": "itop-rk3399-sbc",
+    "product": "iTOP-RK3399 Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3399",
+    "form_factor": "SBC",
+    "price_usd_from": "250.48",
+    "product_url": "https://www.topeet.com/products/itop-rk3399-sbc"
+  },
+  {
+    "handle": "itop-rk3506-sbc",
+    "product": "iTOP-RK3506 Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3506",
+    "form_factor": "SBC",
+    "price_usd_from": "113.58",
+    "product_url": "https://www.topeet.com/products/itop-rk3506-sbc"
+  },
+  {
+    "handle": "itop-rk3562-sbc",
+    "product": "iTOP-RK3562 Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3562",
+    "form_factor": "SBC",
+    "price_usd_from": "197.75",
+    "product_url": "https://www.topeet.com/products/itop-rk3562-sbc"
+  },
+  {
+    "handle": "itop-rk3568-sbc",
+    "product": "iTOP-RK3568 Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3568",
+    "form_factor": "SBC",
+    "price_usd_from": "237.75",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc"
+  },
+  {
+    "handle": "itop-rk3568-sbc-4g",
+    "product": "iTOP-RK3568 Single Board Computer with 4G Module",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3568",
+    "form_factor": "SBC",
+    "price_usd_from": "276.0",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc-4g"
+  },
+  {
+    "handle": "itop-rk3568-sbc-5g",
+    "product": "iTOP-RK3568 Single Board Computer with 5G Module",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3568",
+    "form_factor": "SBC",
+    "price_usd_from": "319.5",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc-5g"
+  },
+  {
+    "handle": "itop-rk3568-stamp-hole-sbc",
+    "product": "iTOP-RK3568 Stamp-Hole Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3568",
+    "form_factor": "SBC",
+    "price_usd_from": "278.62",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-stamp-hole-sbc"
+  },
+  {
+    "handle": "itop-rk3576-mini-sbc",
+    "product": "iTOP-RK3576 Mini Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3576",
+    "form_factor": "SBC",
+    "price_usd_from": "329.58",
+    "product_url": "https://www.topeet.com/products/itop-rk3576-mini-sbc"
+  },
+  {
+    "handle": "itop-rk3576-sbc",
+    "product": "iTOP-RK3576 Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3576",
+    "form_factor": "SBC",
+    "price_usd_from": "367.61",
+    "product_url": "https://www.topeet.com/products/itop-rk3576-sbc"
+  },
+  {
+    "handle": "itop-rk3588-sbc",
+    "product": "iTOP-RK3588 Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "SBC",
+    "price_usd_from": "460.39",
+    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc"
+  },
+  {
+    "handle": "itop-rk3588-sbc-4g",
+    "product": "iTOP-RK3588 Single Board Computer with 4G Module",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "SBC",
+    "price_usd_from": "506.03",
+    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc-4g"
+  },
+  {
+    "handle": "itop-rk3588-sbc-5g",
+    "product": "iTOP-RK3588 Single Board Computer with 5G Module",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "SBC",
+    "price_usd_from": "558.0",
+    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc-5g"
+  },
+  {
+    "handle": "itop-rk3588s-sbc",
+    "product": "iTOP-RK3588S Single Board Computer",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588S",
+    "form_factor": "SBC",
+    "price_usd_from": "400.06",
+    "product_url": "https://www.topeet.com/products/itop-rk3588s-sbc"
+  },
+  {
+    "handle": "itop-rk3399-som",
+    "product": "iTOP-RK3399 SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3399",
+    "form_factor": "SoM",
+    "price_usd_from": "233.49",
+    "product_url": "https://www.topeet.com/products/itop-rk3399-som"
+  },
+  {
+    "handle": "itop-rk3506-som",
+    "product": "iTOP-RK3506 SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3506",
+    "form_factor": "SoM",
+    "price_usd_from": "25.1",
+    "product_url": "https://www.topeet.com/products/itop-rk3506-som"
+  },
+  {
+    "handle": "itop-rk3562-som",
+    "product": "iTOP-RK3562 SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3562",
+    "form_factor": "SoM",
+    "price_usd_from": "197.75",
+    "product_url": "https://www.topeet.com/products/itop-rk3562-som"
+  },
+  {
+    "handle": "itop-rk3568-connector-som",
+    "product": "iTOP-RK3568 Connector SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3568",
+    "form_factor": "SoM",
+    "price_usd_from": "400.56",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-connector-som"
+  },
+  {
+    "handle": "itop-rk3568-stamp-hole-som",
+    "product": "iTOP-RK3568 Stamp-Hole SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3568",
+    "form_factor": "SoM",
+    "price_usd_from": "220.31",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-stamp-hole-som"
+  },
+  {
+    "handle": "itop-rk3576-som",
+    "product": "iTOP-RK3576 SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3576",
+    "form_factor": "SoM",
+    "price_usd_from": "288.51",
+    "product_url": "https://www.topeet.com/products/itop-rk3576-som"
+  },
+  {
+    "handle": "itop-rk3588-connector-som",
+    "product": "iTOP-RK3588 Connector SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "SoM",
+    "price_usd_from": "709.86",
+    "product_url": "https://www.topeet.com/products/itop-rk3588-connector-som"
+  },
+  {
+    "handle": "itop-rk3588-stamp-hole-som",
+    "product": "iTOP-RK3588 Stamp-Hole SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588",
+    "form_factor": "SoM",
+    "price_usd_from": "400.56",
+    "product_url": "https://www.topeet.com/products/itop-rk3588-stamp-hole-som"
+  },
+  {
+    "handle": "itop-rk3588s-som",
+    "product": "iTOP-RK3588S SoM",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3588S",
+    "form_factor": "SoM",
+    "price_usd_from": "384.34",
+    "product_url": "https://www.topeet.com/products/itop-rk3588s-som"
+  },
+  {
+    "handle": "stm32mp157-sbc",
+    "product": "STM32MP157 Single Board Computer",
+    "silicon_family": "STMicroelectronics",
+    "soc_or_sensor": "STM32MP157",
+    "form_factor": "SBC",
+    "price_usd_from": "126.25",
+    "product_url": "https://www.topeet.com/products/stm32mp157-sbc"
+  },
+  {
+    "handle": "stm32mp157-som",
+    "product": "STM32MP157 SoM",
+    "silicon_family": "STMicroelectronics",
+    "soc_or_sensor": "STM32MP157",
+    "form_factor": "SoM",
+    "price_usd_from": "74.03",
+    "product_url": "https://www.topeet.com/products/stm32mp157-som"
+  },
+  {
+    "handle": "4-3-inch-resistive-display-4412-4418",
+    "product": "4.3-inch Resistive Touch Display for iTOP-4412 Elite / 4418",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "S5P4418",
+    "form_factor": "Display / HMI",
+    "price_usd_from": "24.85",
+    "product_url": "https://www.topeet.com/products/4-3-inch-resistive-display-4412-4418"
+  },
+  {
+    "handle": "4x4-matrix-keypad-itop-4412",
+    "product": "4×4 Matrix Keypad for iTOP-4412 Elite",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "Exynos 4412",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "7.61",
+    "product_url": "https://www.topeet.com/products/4x4-matrix-keypad-itop-4412"
+  },
+  {
+    "handle": "avin-module-itop-4412",
+    "product": "AV-in Module for iTOP-4412",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "Exynos 4412",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "24.85",
+    "product_url": "https://www.topeet.com/products/avin-module-itop-4412"
+  },
+  {
+    "handle": "can-rs485-module-itop-4412-4418",
+    "product": "CAN / RS-485 Module for iTOP-4412 Elite / 4418",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "S5P4418",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "24.85",
+    "product_url": "https://www.topeet.com/products/can-rs485-module-itop-4412-4418"
+  },
+  {
+    "handle": "gps-module-itop-4412",
+    "product": "GPS Module for iTOP-4412 Elite",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "Exynos 4412",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "30.42",
+    "product_url": "https://www.topeet.com/products/gps-module-itop-4412"
+  },
+  {
+    "handle": "relay-module-itop-4412-4418",
+    "product": "Relay Module for iTOP-4412 Elite / 4418",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "S5P4418",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "7.61",
+    "product_url": "https://www.topeet.com/products/relay-module-itop-4412-4418"
+  },
+  {
+    "handle": "stepper-motor-module-itop-4412",
+    "product": "Stepper Motor Module for iTOP-4412 Elite",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "Exynos 4412",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "12.17",
+    "product_url": "https://www.topeet.com/products/stepper-motor-module-itop-4412"
+  },
+  {
+    "handle": "vga-module-itop-4412-4418",
+    "product": "VGA Module for iTOP-4412 Elite / 4418",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "S5P4418",
+    "form_factor": "Module / accessory",
+    "price_usd_from": "22.31",
+    "product_url": "https://www.topeet.com/products/vga-module-itop-4412-4418"
+  },
+  {
+    "handle": "itop-4412-all-in-one-sbc",
+    "product": "iTOP-4412 All-in-One Single Board Computer",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "Exynos 4412",
+    "form_factor": "SBC",
+    "price_usd_from": "303.72",
+    "product_url": "https://www.topeet.com/products/itop-4412-all-in-one-sbc"
+  },
+  {
+    "handle": "itop-4412-sbc",
+    "product": "iTOP-4412 Elite Single Board Computer",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "Exynos 4412",
+    "form_factor": "SBC",
+    "price_usd_from": "197.75",
+    "product_url": "https://www.topeet.com/products/itop-4412-sbc"
+  },
+  {
+    "handle": "itop-6818-sbc",
+    "product": "iTOP-6818 Single Board Computer",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "S5P6818",
+    "form_factor": "SBC",
+    "price_usd_from": "223.1",
+    "product_url": "https://www.topeet.com/products/itop-6818-sbc"
+  },
+  {
+    "handle": "s5p4418-s5p6818-stamp-hole-som",
+    "product": "S5P4418 / S5P6818 Stamp-Hole SoM",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "S5P4418",
+    "form_factor": "SoM",
+    "price_usd_from": "151.61",
+    "product_url": "https://www.topeet.com/products/s5p4418-s5p6818-stamp-hole-som"
+  },
+  {
+    "handle": "itop-4412-pop-som",
+    "product": "iTOP-4412 POP SoM",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "Exynos 4412",
+    "form_factor": "SoM",
+    "price_usd_from": "182.54",
+    "product_url": "https://www.topeet.com/products/itop-4412-pop-som"
+  },
+  {
+    "handle": "itop-4412-som",
+    "product": "iTOP-4412 SoM",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "Exynos 4412",
+    "form_factor": "SoM",
+    "price_usd_from": "199.77",
+    "product_url": "https://www.topeet.com/products/itop-4412-som"
+  },
+  {
+    "handle": "itop-4418-6818-connector-som",
+    "product": "iTOP-4418 / 6818 Connector SoM",
+    "silicon_family": "Samsung Exynos",
+    "soc_or_sensor": "S5P4418",
+    "form_factor": "SoM",
+    "price_usd_from": "151.61",
+    "product_url": "https://www.topeet.com/products/itop-4418-6818-connector-som"
+  },
+  {
+    "handle": "16-port-rs485-rs232-ethernet-serial-server",
+    "product": "16-port RS-485 / RS-232 to Ethernet Serial Server",
+    "silicon_family": "System-level",
+    "soc_or_sensor": "",
+    "form_factor": "System",
+    "price_usd_from": "552.68",
+    "product_url": "https://www.topeet.com/products/16-port-rs485-rs232-ethernet-serial-server"
+  },
+  {
+    "handle": "4g-industrial-edge-plc-iot-box",
+    "product": "4G Industrial Edge Computing / PLC IoT Box",
+    "silicon_family": "System-level",
+    "soc_or_sensor": "",
+    "form_factor": "System",
+    "price_usd_from": "223.1",
+    "product_url": "https://www.topeet.com/products/4g-industrial-edge-plc-iot-box"
+  },
+  {
+    "handle": "ai-edge-computing-box-video-gateway",
+    "product": "AI Edge Computing Box / Multi-channel Video Gateway",
+    "silicon_family": "System-level",
+    "soc_or_sensor": "",
+    "form_factor": "System",
+    "price_usd_from": "126.76",
+    "product_url": "https://www.topeet.com/products/ai-edge-computing-box-video-gateway"
+  },
+  {
+    "handle": "lingqian-4g-5g-ai-edge-computing-box",
+    "product": "Lingqian 4G/5G AI Edge Computing Box",
+    "silicon_family": "System-level",
+    "soc_or_sensor": "",
+    "form_factor": "System",
+    "price_usd_from": "757.52",
+    "product_url": "https://www.topeet.com/products/lingqian-4g-5g-ai-edge-computing-box"
+  },
+  {
+    "handle": "etop-6ul-mannv10-industrial-pc",
+    "product": "eTOP 6UL-MANNV10 Embedded Industrial PC / DTU",
+    "silicon_family": "System-level",
+    "soc_or_sensor": "",
+    "form_factor": "System",
+    "price_usd_from": "233.24",
+    "product_url": "https://www.topeet.com/products/etop-6ul-mannv10-industrial-pc"
+  }
+]
