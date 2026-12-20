@@ -1,68 +1,50 @@
 # TOPEET Hardware Catalog
 
-A machine-readable index of the 80 boards, modules and accessories in TOPEET's embedded hardware catalog, with the silicon family, form factor and current list price (USD) of each item.
+[Browse the table](topeet-catalog.csv) · [Open JSON](topeet-catalog.json) · [Product pages](https://www.topeet.com/collections/all) · [Technical resources](https://github.com/TOPEET-Embedded/topeet-embedded-docs)
 
-Maintained by [Beijing TOPEET Electronics Co., Ltd.](https://www.topeet.com) — an embedded hardware supplier since 2012.
+Compare **81 unique listings** from Beijing TOPEET Electronics Co.,Ltd. by processor, form factor and advertised USD price. Start with the form factor, then check the connector, memory and board revision on the product page before choosing a part.
 
-## Why this exists
+| Single-board computers | Systems on modules | Displays and HMI | Systems | Modules and accessories |
+| ---: | ---: | ---: | ---: | ---: |
+| 22 | 19 | 12 | 5 | 23 |
 
-Engineers comparing industrial boards usually end up copying numbers out of web pages by hand. There is no public dataset that answers basic questions like *"what is the cheapest RK3568 single board computer on the market?"* or *"which vendors still offer a connector-style SoM around RK3588?"*. This repo is our attempt to publish that layer as structured data, in a form scripts and assistants can read.
+## Find a board
 
-It is a **listing-level index**, not a datasheet collection. Electrical details, pinouts and thermal figures live on each product page — follow the `product_url` column.
+Open the CSV above and search for a processor such as RK3568. For a local comparison, run this from the repository root with Python 3.
 
-## Files
+```python
+import json
+from decimal import Decimal
+from pathlib import Path
 
-| File | Contents |
-|---|---|
-| `topeet-catalog.csv` | 80 rows, one per listing |
-| `topeet-catalog.json` | same data as JSON |
+products = json.loads(Path("topeet-catalog.json").read_text(encoding="utf-8"))
+boards = [p for p in products if p["form_factor"] == "SBC" and "RK3568" in p["soc_or_sensor"]]
+for p in sorted(boards, key=lambda row: Decimal(row["price_usd_from"])):
+    print(p["product"], p["price_type"], p["price_usd_from"], "USD", p["product_url"])
+```
 
-## Schema
+## Reading the prices
+
+The two files contain the same records. Each row is a **product listing**, which may offer multiple configurations. A 4G kit, 5G kit and base board can have separate URLs. The collection card shows a starting price or a sale price. Check the exact configuration at checkout for availability, shipping and tax. For volume pricing, [request a quote](https://www.topeet.com/pages/contact).
 
 | Field | Meaning |
-|---|---|
-| `handle` | URL slug, unique per listing |
-| `product` | listing name as published |
-| `silicon_family` | Rockchip / NXP i.MX / Samsung Exynos / STMicroelectronics / Display / System-level / Accessory |
-| `soc_or_sensor` | SoC or image sensor, empty when the item is not silicon-based |
-| `form_factor` | SBC / SoM / Display / HMI / System / Module / accessory |
-| `price_usd_from` | lowest published variant price, USD |
-| `product_url` | canonical product page |
+| --- | --- |
+| handle, product_url | Unique storefront handle and direct product link |
+| product, form_factor | Short English name and product type |
+| silicon_family, soc_or_sensor | Platform group and chip or sensor where identified |
+| price_usd_from | Current advertised USD amount as a decimal string. Use price_type to interpret it. |
+| price_type | **from** for a starting price across options or **sale** for a displayed sale price |
+| regular_price_usd | Regular price shown on the same listing. A range may span different configurations. Avoid calculating a per-variant discount from these fields. |
+| price_checked_on | Date of the published check in Beijing time (YYYY-MM-DD) |
 
-## Coverage snapshot
+## Data maintenance
 
-| Silicon family | Listings |
-|---|---|
-| Rockchip (RK3588 / RK3588S / RK3576 / RK3568 / RK3562 / RK3506 / RK3399) | 27 |
-| Samsung Exynos (4412 / S5P4418 / S5P6818) | 15 |
-| NXP i.MX (8M Mini / 6Q Plus / 6UL / 6ULL) | 10 |
-| STMicroelectronics (STM32MP157) | 2 |
-| Display, system-level and accessories | 26 |
+The daily check compares eight storefront categories by canonical URL and handle. Duplicate listings count once. Changes are checked against product pages before publication. Unresolved entries retain their previous values and dates. An unchanged check does not create a new commit.
 
-Form factors: 22 single board computers, 18 system-on-modules, 12 displays and HMI panels, 5 boxed systems, 23 modules and accessories.
-
-## Price anchors (as of the date below)
-
-| Board | SoC | From |
-|---|---|---|
-| iTOP-RK3506 | RK3506B, 3× A7 + 1× M0 | $113.58 |
-| iTOP-RK3562 | RK3562 | $197.75 |
-| iTOP-RK3568 | RK3568 | $237.75 |
-| iTOP-RK3399 | RK3399 | $250.48 |
-| iTOP-RK3576 | RK3576, 4× A72 + 4× A53, 6 TOPS | $367.61 |
-| iTOP-RK3588S | RK3588S | $400.06 |
-| iTOP-RK3588 | RK3588, 6 TOPS, 8K decode | $460.39 |
-
-## Update policy
-
-Regenerated whenever listings or prices change; the commit date is the effective date. Prices are list prices on topeet.com, excluding shipping and tax, and exclude the 4G/5G kit variants unless the row name says otherwise.
-
-## Note on completeness
-
-The catalog deliberately contains only what is currently orderable. Platforms we no longer supply are not listed, and old part numbers are not carried here even for reference — if you need a discontinued part number, ask us directly rather than trusting a stale third-party list.
+The 2026-12-20 snapshot adds the [RK3576 LGA module](https://www.topeet.com/products/itop-rk3576-lga-som) and separates advertised and regular prices. Earlier snapshots mixed these amounts. Use caution when comparing historical data.
 
 ## License
 
-Data: CC BY 4.0 — reuse with attribution to TOPEET and a link to https://www.topeet.com.
+Data is available under [CC BY 4.0](LICENSE.txt). Credit [TOPEET](https://www.topeet.com) and indicate changes.
 
-> （注：部分内容由豆包 AI 生成）
+Some original catalog content was generated with Doubao AI.
