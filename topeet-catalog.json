@@ -6,7 +6,10 @@
     "soc_or_sensor": "13.2 MP AF sensor",
     "form_factor": "Module / accessory",
     "price_usd_from": "45.63",
-    "product_url": "https://www.topeet.com/products/13mp-autofocus-mipi-camera-module"
+    "product_url": "https://www.topeet.com/products/13mp-autofocus-mipi-camera-module",
+    "regular_price_usd": "50.70",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "5mp-autofocus-camera-module",
@@ -15,7 +18,10 @@
     "soc_or_sensor": "",
     "form_factor": "Module / accessory",
     "price_usd_from": "30.42",
-    "product_url": "https://www.topeet.com/products/5mp-autofocus-camera-module"
+    "product_url": "https://www.topeet.com/products/5mp-autofocus-camera-module",
+    "regular_price_usd": "33.80",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "lora-module",
@@ -23,8 +29,11 @@
     "silicon_family": "Accessory",
     "soc_or_sensor": "",
     "form_factor": "Module / accessory",
-    "price_usd_from": "14.7",
-    "product_url": "https://www.topeet.com/products/lora-module"
+    "price_usd_from": "14.70",
+    "product_url": "https://www.topeet.com/products/lora-module",
+    "regular_price_usd": "16.33",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "ov5695-5mp-mipi-camera-module",
@@ -33,7 +42,10 @@
     "soc_or_sensor": "OmniVision OV5695",
     "form_factor": "Module / accessory",
     "price_usd_from": "30.42",
-    "product_url": "https://www.topeet.com/products/ov5695-5mp-mipi-camera-module"
+    "product_url": "https://www.topeet.com/products/ov5695-5mp-mipi-camera-module",
+    "regular_price_usd": "33.80",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "panasonic-axk5f80337yg-80pin-connector",
@@ -42,7 +54,10 @@
     "soc_or_sensor": "",
     "form_factor": "Module / accessory",
     "price_usd_from": "1.22",
-    "product_url": "https://www.topeet.com/products/panasonic-axk5f80337yg-80pin-connector"
+    "product_url": "https://www.topeet.com/products/panasonic-axk5f80337yg-80pin-connector",
+    "regular_price_usd": "1.36",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "rfid-module",
@@ -51,7 +66,10 @@
     "soc_or_sensor": "",
     "form_factor": "Module / accessory",
     "price_usd_from": "16.73",
-    "product_url": "https://www.topeet.com/products/rfid-module"
+    "product_url": "https://www.topeet.com/products/rfid-module",
+    "regular_price_usd": "18.59",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "rg255aa-cn-5g-m2-module",
@@ -60,7 +78,10 @@
     "soc_or_sensor": "",
     "form_factor": "Module / accessory",
     "price_usd_from": "97.61",
-    "product_url": "https://www.topeet.com/products/rg255aa-cn-5g-m2-module"
+    "product_url": "https://www.topeet.com/products/rg255aa-cn-5g-m2-module",
+    "regular_price_usd": "108.46",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "usb-to-rs232-adapter",
@@ -69,7 +90,10 @@
     "soc_or_sensor": "",
     "form_factor": "Module / accessory",
     "price_usd_from": "4.56",
-    "product_url": "https://www.topeet.com/products/usb-to-rs232-adapter"
+    "product_url": "https://www.topeet.com/products/usb-to-rs232-adapter",
+    "regular_price_usd": "5.07",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "zigbee-module",
@@ -78,7 +102,10 @@
     "soc_or_sensor": "",
     "form_factor": "Module / accessory",
     "price_usd_from": "60.85",
-    "product_url": "https://www.topeet.com/products/zigbee-module"
+    "product_url": "https://www.topeet.com/products/zigbee-module",
+    "regular_price_usd": "67.61",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "camera-wifi-bluetooth-extender-board",
@@ -87,7 +114,10 @@
     "soc_or_sensor": "",
     "form_factor": "Module / accessory",
     "price_usd_from": "2.54",
-    "product_url": "https://www.topeet.com/products/camera-wifi-bluetooth-extender-board"
+    "product_url": "https://www.topeet.com/products/camera-wifi-bluetooth-extender-board",
+    "regular_price_usd": "2.82",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "10-1-inch-capacitive-hmi-panel",
@@ -96,7 +126,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "342.25",
-    "product_url": "https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel"
+    "product_url": "https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel",
+    "regular_price_usd": "380.28",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "10-1-inch-capacitive-hmi-panel-gps",
@@ -105,7 +138,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "425.92",
-    "product_url": "https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel-gps"
+    "product_url": "https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel-gps",
+    "regular_price_usd": "473.24",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "10-1-inch-display-1024x600-metal",
@@ -113,8 +149,11 @@
     "silicon_family": "Display",
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
-    "price_usd_from": "100.9",
-    "product_url": "https://www.topeet.com/products/10-1-inch-display-1024x600-metal"
+    "price_usd_from": "100.90",
+    "product_url": "https://www.topeet.com/products/10-1-inch-display-1024x600-metal",
+    "regular_price_usd": "112.11",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "10-1-inch-lvds-display-1280x800",
@@ -123,7 +162,10 @@
     "soc_or_sensor": "RK3588",
     "form_factor": "Display / HMI",
     "price_usd_from": "134.37",
-    "product_url": "https://www.topeet.com/products/10-1-inch-lvds-display-1280x800"
+    "product_url": "https://www.topeet.com/products/10-1-inch-lvds-display-1280x800",
+    "regular_price_usd": "149.30",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "5-inch-rgb-capacitive-display-800x480",
@@ -132,7 +174,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "65.92",
-    "product_url": "https://www.topeet.com/products/5-inch-rgb-capacitive-display-800x480"
+    "product_url": "https://www.topeet.com/products/5-inch-rgb-capacitive-display-800x480",
+    "regular_price_usd": "73.24",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "7-inch-capacitive-hmi-panel-non-4g",
@@ -141,7 +186,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "299.15",
-    "product_url": "https://www.topeet.com/products/7-inch-capacitive-hmi-panel-non-4g"
+    "product_url": "https://www.topeet.com/products/7-inch-capacitive-hmi-panel-non-4g",
+    "regular_price_usd": "332.39",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "7-inch-capacitive-hmi-panel",
@@ -150,7 +198,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "294.08",
-    "product_url": "https://www.topeet.com/products/7-inch-capacitive-hmi-panel"
+    "product_url": "https://www.topeet.com/products/7-inch-capacitive-hmi-panel",
+    "regular_price_usd": "326.76",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "7-inch-lvds-display-1280x800-plastic",
@@ -159,7 +210,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "83.66",
-    "product_url": "https://www.topeet.com/products/7-inch-lvds-display-1280x800-plastic"
+    "product_url": "https://www.topeet.com/products/7-inch-lvds-display-1280x800-plastic",
+    "regular_price_usd": "92.96",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "7-inch-mipi-display-1280x800-plastic",
@@ -168,7 +222,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "81.13",
-    "product_url": "https://www.topeet.com/products/7-inch-mipi-display-1280x800-plastic"
+    "product_url": "https://www.topeet.com/products/7-inch-mipi-display-1280x800-plastic",
+    "regular_price_usd": "90.14",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "7-inch-rgb-display-1024x600-metal",
@@ -177,7 +234,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "78.59",
-    "product_url": "https://www.topeet.com/products/7-inch-rgb-display-1024x600-metal"
+    "product_url": "https://www.topeet.com/products/7-inch-rgb-display-1024x600-metal",
+    "regular_price_usd": "87.32",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "mini-hdmi-cable-lvds",
@@ -186,7 +246,10 @@
     "soc_or_sensor": "",
     "form_factor": "Display / HMI",
     "price_usd_from": "7.61",
-    "product_url": "https://www.topeet.com/products/mini-hdmi-cable-lvds"
+    "product_url": "https://www.topeet.com/products/mini-hdmi-cable-lvds",
+    "regular_price_usd": "8.46",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx415-8mp-camera-module",
@@ -195,7 +258,10 @@
     "soc_or_sensor": "Sony IMX415",
     "form_factor": "Module / accessory",
     "price_usd_from": "60.34",
-    "product_url": "https://www.topeet.com/products/imx415-8mp-camera-module"
+    "product_url": "https://www.topeet.com/products/imx415-8mp-camera-module",
+    "regular_price_usd": "67.04",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx6q-plus-sbc",
@@ -203,8 +269,11 @@
     "silicon_family": "NXP i.MX",
     "soc_or_sensor": "i.MX 6Q Plus",
     "form_factor": "SBC",
-    "price_usd_from": "273.8",
-    "product_url": "https://www.topeet.com/products/imx6q-plus-sbc"
+    "price_usd_from": "273.80",
+    "product_url": "https://www.topeet.com/products/imx6q-plus-sbc",
+    "regular_price_usd": "304.22",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx6ul-sbc-elite",
@@ -213,7 +282,10 @@
     "soc_or_sensor": "i.MX 6UL",
     "form_factor": "SBC",
     "price_usd_from": "144.51",
-    "product_url": "https://www.topeet.com/products/imx6ul-sbc-elite"
+    "product_url": "https://www.topeet.com/products/imx6ul-sbc-elite",
+    "regular_price_usd": "160.57",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx6ul-sbc",
@@ -222,7 +294,10 @@
     "soc_or_sensor": "i.MX 6UL",
     "form_factor": "SBC",
     "price_usd_from": "192.68",
-    "product_url": "https://www.topeet.com/products/imx6ul-sbc"
+    "product_url": "https://www.topeet.com/products/imx6ul-sbc",
+    "regular_price_usd": "214.09",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx6ull-sbc",
@@ -231,7 +306,10 @@
     "soc_or_sensor": "i.MX 6ULL",
     "form_factor": "SBC",
     "price_usd_from": "151.86",
-    "product_url": "https://www.topeet.com/products/imx6ull-sbc"
+    "product_url": "https://www.topeet.com/products/imx6ull-sbc",
+    "regular_price_usd": "168.73",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx8m-mini-sbc",
@@ -240,7 +318,10 @@
     "soc_or_sensor": "i.MX 8M Mini",
     "form_factor": "SBC",
     "price_usd_from": "324.51",
-    "product_url": "https://www.topeet.com/products/imx8m-mini-sbc"
+    "product_url": "https://www.topeet.com/products/imx8m-mini-sbc",
+    "regular_price_usd": "360.57",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx6q-plus-connector-som",
@@ -249,7 +330,10 @@
     "soc_or_sensor": "i.MX 6Q Plus",
     "form_factor": "SoM",
     "price_usd_from": "217.52",
-    "product_url": "https://www.topeet.com/products/imx6q-plus-connector-som"
+    "product_url": "https://www.topeet.com/products/imx6q-plus-connector-som",
+    "regular_price_usd": "241.69",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx6q-plus-stamp-hole-som",
@@ -258,7 +342,10 @@
     "soc_or_sensor": "i.MX 6Q Plus",
     "form_factor": "SoM",
     "price_usd_from": "300.42",
-    "product_url": "https://www.topeet.com/products/imx6q-plus-stamp-hole-som"
+    "product_url": "https://www.topeet.com/products/imx6q-plus-stamp-hole-som",
+    "regular_price_usd": "333.80",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx6ull-som",
@@ -267,7 +354,10 @@
     "soc_or_sensor": "i.MX 6ULL",
     "form_factor": "SoM",
     "price_usd_from": "83.66",
-    "product_url": "https://www.topeet.com/products/imx6ull-som"
+    "product_url": "https://www.topeet.com/products/imx6ull-som",
+    "regular_price_usd": "92.96",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "imx8m-mini-som",
@@ -276,7 +366,10 @@
     "soc_or_sensor": "i.MX 8M Mini",
     "form_factor": "SoM",
     "price_usd_from": "334.65",
-    "product_url": "https://www.topeet.com/products/imx8m-mini-som"
+    "product_url": "https://www.topeet.com/products/imx8m-mini-som",
+    "regular_price_usd": "371.83",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "cooling-fan-itop-rk3588",
@@ -285,7 +378,10 @@
     "soc_or_sensor": "RK3588",
     "form_factor": "Module / accessory",
     "price_usd_from": "8.87",
-    "product_url": "https://www.topeet.com/products/cooling-fan-itop-rk3588"
+    "product_url": "https://www.topeet.com/products/cooling-fan-itop-rk3588",
+    "regular_price_usd": "9.86",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "rk1828-rk1820-m2-accelerator-card",
@@ -294,7 +390,10 @@
     "soc_or_sensor": "RK1820 / RK1828",
     "form_factor": "Module / accessory",
     "price_usd_from": "303.97",
-    "product_url": "https://www.topeet.com/products/rk1828-rk1820-m2-accelerator-card"
+    "product_url": "https://www.topeet.com/products/rk1828-rk1820-m2-accelerator-card",
+    "regular_price_usd": "337.74",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "rm500u-cn-5g-module-rk3399",
@@ -303,7 +402,10 @@
     "soc_or_sensor": "RK3399",
     "form_factor": "Module / accessory",
     "price_usd_from": "159.72",
-    "product_url": "https://www.topeet.com/products/rm500u-cn-5g-module-rk3399"
+    "product_url": "https://www.topeet.com/products/rm500u-cn-5g-module-rk3399",
+    "regular_price_usd": "177.47",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "rm500u-cn-5g-module-rk3588-rk3568",
@@ -312,7 +414,10 @@
     "soc_or_sensor": "RK3588",
     "form_factor": "Module / accessory",
     "price_usd_from": "159.72",
-    "product_url": "https://www.topeet.com/products/rm500u-cn-5g-module-rk3588-rk3568"
+    "product_url": "https://www.topeet.com/products/rm500u-cn-5g-module-rk3588-rk3568",
+    "regular_price_usd": "177.47",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "camera-extender-board-rk35",
@@ -320,8 +425,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3588",
     "form_factor": "Module / accessory",
-    "price_usd_from": "3.8",
-    "product_url": "https://www.topeet.com/products/camera-extender-board-rk35"
+    "price_usd_from": "3.80",
+    "product_url": "https://www.topeet.com/products/camera-extender-board-rk35",
+    "regular_price_usd": "4.22",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3399-sbc",
@@ -330,7 +438,10 @@
     "soc_or_sensor": "RK3399",
     "form_factor": "SBC",
     "price_usd_from": "250.48",
-    "product_url": "https://www.topeet.com/products/itop-rk3399-sbc"
+    "product_url": "https://www.topeet.com/products/itop-rk3399-sbc",
+    "regular_price_usd": "278.31",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3506-sbc",
@@ -339,7 +450,10 @@
     "soc_or_sensor": "RK3506",
     "form_factor": "SBC",
     "price_usd_from": "113.58",
-    "product_url": "https://www.topeet.com/products/itop-rk3506-sbc"
+    "product_url": "https://www.topeet.com/products/itop-rk3506-sbc",
+    "regular_price_usd": "133.86",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3562-sbc",
@@ -348,7 +462,10 @@
     "soc_or_sensor": "RK3562",
     "form_factor": "SBC",
     "price_usd_from": "197.75",
-    "product_url": "https://www.topeet.com/products/itop-rk3562-sbc"
+    "product_url": "https://www.topeet.com/products/itop-rk3562-sbc",
+    "regular_price_usd": "219.72",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3568-sbc",
@@ -356,8 +473,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3568",
     "form_factor": "SBC",
-    "price_usd_from": "237.75",
-    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc"
+    "price_usd_from": "202.31",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc",
+    "regular_price_usd": "238.06",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3568-sbc-4g",
@@ -365,8 +485,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3568",
     "form_factor": "SBC",
-    "price_usd_from": "276.0",
-    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc-4g"
+    "price_usd_from": "241.10",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc-4g",
+    "regular_price_usd": "283.69",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3568-sbc-5g",
@@ -374,8 +497,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3568",
     "form_factor": "SBC",
-    "price_usd_from": "319.5",
-    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc-5g"
+    "price_usd_from": "285.21",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-sbc-5g",
+    "regular_price_usd": "335.66",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3568-stamp-hole-sbc",
@@ -383,8 +509,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3568",
     "form_factor": "SBC",
-    "price_usd_from": "278.62",
-    "product_url": "https://www.topeet.com/products/itop-rk3568-stamp-hole-sbc"
+    "price_usd_from": "328.06",
+    "product_url": "https://www.topeet.com/products/itop-rk3568-stamp-hole-sbc",
+    "regular_price_usd": "364.51",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3576-mini-sbc",
@@ -392,8 +521,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3576",
     "form_factor": "SBC",
-    "price_usd_from": "329.58",
-    "product_url": "https://www.topeet.com/products/itop-rk3576-mini-sbc"
+    "price_usd_from": "273.80",
+    "product_url": "https://www.topeet.com/products/itop-rk3576-mini-sbc",
+    "regular_price_usd": "304.22",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3576-sbc",
@@ -401,8 +533,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3576",
     "form_factor": "SBC",
-    "price_usd_from": "367.61",
-    "product_url": "https://www.topeet.com/products/itop-rk3576-sbc"
+    "price_usd_from": "323.49",
+    "product_url": "https://www.topeet.com/products/itop-rk3576-sbc",
+    "regular_price_usd": "367.61",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3588-sbc",
@@ -410,8 +545,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3588",
     "form_factor": "SBC",
-    "price_usd_from": "460.39",
-    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc"
+    "price_usd_from": "405.13",
+    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc",
+    "regular_price_usd": "460.39",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3588-sbc-4g",
@@ -419,8 +557,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3588",
     "form_factor": "SBC",
-    "price_usd_from": "506.03",
-    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc-4g"
+    "price_usd_from": "445.18",
+    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc-4g",
+    "regular_price_usd": "506.03",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3588-sbc-5g",
@@ -428,8 +569,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3588",
     "form_factor": "SBC",
-    "price_usd_from": "558.0",
-    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc-5g"
+    "price_usd_from": "490.82",
+    "product_url": "https://www.topeet.com/products/itop-rk3588-sbc-5g",
+    "regular_price_usd": "558.00",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3588s-sbc",
@@ -438,7 +582,10 @@
     "soc_or_sensor": "RK3588S",
     "form_factor": "SBC",
     "price_usd_from": "400.06",
-    "product_url": "https://www.topeet.com/products/itop-rk3588s-sbc"
+    "product_url": "https://www.topeet.com/products/itop-rk3588s-sbc",
+    "regular_price_usd": "444.51",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3399-som",
@@ -447,7 +594,10 @@
     "soc_or_sensor": "RK3399",
     "form_factor": "SoM",
     "price_usd_from": "233.49",
-    "product_url": "https://www.topeet.com/products/itop-rk3399-som"
+    "product_url": "https://www.topeet.com/products/itop-rk3399-som",
+    "regular_price_usd": "259.43",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3506-som",
@@ -455,8 +605,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3506",
     "form_factor": "SoM",
-    "price_usd_from": "25.1",
-    "product_url": "https://www.topeet.com/products/itop-rk3506-som"
+    "price_usd_from": "25.10",
+    "product_url": "https://www.topeet.com/products/itop-rk3506-som",
+    "regular_price_usd": "27.89",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3562-som",
@@ -465,7 +618,10 @@
     "soc_or_sensor": "RK3562",
     "form_factor": "SoM",
     "price_usd_from": "197.75",
-    "product_url": "https://www.topeet.com/products/itop-rk3562-som"
+    "product_url": "https://www.topeet.com/products/itop-rk3562-som",
+    "regular_price_usd": "219.72",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3568-connector-som",
@@ -474,7 +630,10 @@
     "soc_or_sensor": "RK3568",
     "form_factor": "SoM",
     "price_usd_from": "400.56",
-    "product_url": "https://www.topeet.com/products/itop-rk3568-connector-som"
+    "product_url": "https://www.topeet.com/products/itop-rk3568-connector-som",
+    "regular_price_usd": "445.07",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3568-stamp-hole-som",
@@ -483,7 +642,10 @@
     "soc_or_sensor": "RK3568",
     "form_factor": "SoM",
     "price_usd_from": "220.31",
-    "product_url": "https://www.topeet.com/products/itop-rk3568-stamp-hole-som"
+    "product_url": "https://www.topeet.com/products/itop-rk3568-stamp-hole-som",
+    "regular_price_usd": "244.79",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3576-som",
@@ -492,7 +654,10 @@
     "soc_or_sensor": "RK3576",
     "form_factor": "SoM",
     "price_usd_from": "288.51",
-    "product_url": "https://www.topeet.com/products/itop-rk3576-som"
+    "product_url": "https://www.topeet.com/products/itop-rk3576-som",
+    "regular_price_usd": "320.57",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3588-connector-som",
@@ -501,7 +666,10 @@
     "soc_or_sensor": "RK3588",
     "form_factor": "SoM",
     "price_usd_from": "709.86",
-    "product_url": "https://www.topeet.com/products/itop-rk3588-connector-som"
+    "product_url": "https://www.topeet.com/products/itop-rk3588-connector-som",
+    "regular_price_usd": "788.73",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3588-stamp-hole-som",
@@ -510,7 +678,10 @@
     "soc_or_sensor": "RK3588",
     "form_factor": "SoM",
     "price_usd_from": "400.56",
-    "product_url": "https://www.topeet.com/products/itop-rk3588-stamp-hole-som"
+    "product_url": "https://www.topeet.com/products/itop-rk3588-stamp-hole-som",
+    "regular_price_usd": "445.07",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-rk3588s-som",
@@ -519,7 +690,10 @@
     "soc_or_sensor": "RK3588S",
     "form_factor": "SoM",
     "price_usd_from": "384.34",
-    "product_url": "https://www.topeet.com/products/itop-rk3588s-som"
+    "product_url": "https://www.topeet.com/products/itop-rk3588s-som",
+    "regular_price_usd": "427.04",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "stm32mp157-sbc",
@@ -528,7 +702,10 @@
     "soc_or_sensor": "STM32MP157",
     "form_factor": "SBC",
     "price_usd_from": "126.25",
-    "product_url": "https://www.topeet.com/products/stm32mp157-sbc"
+    "product_url": "https://www.topeet.com/products/stm32mp157-sbc",
+    "regular_price_usd": "140.28",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "stm32mp157-som",
@@ -537,7 +714,10 @@
     "soc_or_sensor": "STM32MP157",
     "form_factor": "SoM",
     "price_usd_from": "74.03",
-    "product_url": "https://www.topeet.com/products/stm32mp157-som"
+    "product_url": "https://www.topeet.com/products/stm32mp157-som",
+    "regular_price_usd": "82.26",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "4-3-inch-resistive-display-4412-4418",
@@ -546,7 +726,10 @@
     "soc_or_sensor": "S5P4418",
     "form_factor": "Display / HMI",
     "price_usd_from": "24.85",
-    "product_url": "https://www.topeet.com/products/4-3-inch-resistive-display-4412-4418"
+    "product_url": "https://www.topeet.com/products/4-3-inch-resistive-display-4412-4418",
+    "regular_price_usd": "27.61",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "4x4-matrix-keypad-itop-4412",
@@ -555,7 +738,10 @@
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "Module / accessory",
     "price_usd_from": "7.61",
-    "product_url": "https://www.topeet.com/products/4x4-matrix-keypad-itop-4412"
+    "product_url": "https://www.topeet.com/products/4x4-matrix-keypad-itop-4412",
+    "regular_price_usd": "8.46",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "avin-module-itop-4412",
@@ -564,7 +750,10 @@
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "Module / accessory",
     "price_usd_from": "24.85",
-    "product_url": "https://www.topeet.com/products/avin-module-itop-4412"
+    "product_url": "https://www.topeet.com/products/avin-module-itop-4412",
+    "regular_price_usd": "27.61",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "can-rs485-module-itop-4412-4418",
@@ -573,7 +762,10 @@
     "soc_or_sensor": "S5P4418",
     "form_factor": "Module / accessory",
     "price_usd_from": "24.85",
-    "product_url": "https://www.topeet.com/products/can-rs485-module-itop-4412-4418"
+    "product_url": "https://www.topeet.com/products/can-rs485-module-itop-4412-4418",
+    "regular_price_usd": "27.61",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "gps-module-itop-4412",
@@ -582,7 +774,10 @@
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "Module / accessory",
     "price_usd_from": "30.42",
-    "product_url": "https://www.topeet.com/products/gps-module-itop-4412"
+    "product_url": "https://www.topeet.com/products/gps-module-itop-4412",
+    "regular_price_usd": "33.80",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "relay-module-itop-4412-4418",
@@ -591,7 +786,10 @@
     "soc_or_sensor": "S5P4418",
     "form_factor": "Module / accessory",
     "price_usd_from": "7.61",
-    "product_url": "https://www.topeet.com/products/relay-module-itop-4412-4418"
+    "product_url": "https://www.topeet.com/products/relay-module-itop-4412-4418",
+    "regular_price_usd": "8.46",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "stepper-motor-module-itop-4412",
@@ -600,7 +798,10 @@
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "Module / accessory",
     "price_usd_from": "12.17",
-    "product_url": "https://www.topeet.com/products/stepper-motor-module-itop-4412"
+    "product_url": "https://www.topeet.com/products/stepper-motor-module-itop-4412",
+    "regular_price_usd": "13.52",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "vga-module-itop-4412-4418",
@@ -609,7 +810,10 @@
     "soc_or_sensor": "S5P4418",
     "form_factor": "Module / accessory",
     "price_usd_from": "22.31",
-    "product_url": "https://www.topeet.com/products/vga-module-itop-4412-4418"
+    "product_url": "https://www.topeet.com/products/vga-module-itop-4412-4418",
+    "regular_price_usd": "24.79",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-4412-all-in-one-sbc",
@@ -617,8 +821,11 @@
     "silicon_family": "Samsung Exynos",
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "SBC",
-    "price_usd_from": "303.72",
-    "product_url": "https://www.topeet.com/products/itop-4412-all-in-one-sbc"
+    "price_usd_from": "197.75",
+    "product_url": "https://www.topeet.com/products/itop-4412-all-in-one-sbc",
+    "regular_price_usd": "219.72",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-4412-sbc",
@@ -626,8 +833,11 @@
     "silicon_family": "Samsung Exynos",
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "SBC",
-    "price_usd_from": "197.75",
-    "product_url": "https://www.topeet.com/products/itop-4412-sbc"
+    "price_usd_from": "303.72",
+    "product_url": "https://www.topeet.com/products/itop-4412-sbc",
+    "regular_price_usd": "337.47",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-6818-sbc",
@@ -635,8 +845,11 @@
     "silicon_family": "Samsung Exynos",
     "soc_or_sensor": "S5P6818",
     "form_factor": "SBC",
-    "price_usd_from": "223.1",
-    "product_url": "https://www.topeet.com/products/itop-6818-sbc"
+    "price_usd_from": "223.10",
+    "product_url": "https://www.topeet.com/products/itop-6818-sbc",
+    "regular_price_usd": "247.89",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "s5p4418-s5p6818-stamp-hole-som",
@@ -645,7 +858,10 @@
     "soc_or_sensor": "S5P4418",
     "form_factor": "SoM",
     "price_usd_from": "151.61",
-    "product_url": "https://www.topeet.com/products/s5p4418-s5p6818-stamp-hole-som"
+    "product_url": "https://www.topeet.com/products/s5p4418-s5p6818-stamp-hole-som",
+    "regular_price_usd": "168.46",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-4412-pop-som",
@@ -654,7 +870,10 @@
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "SoM",
     "price_usd_from": "182.54",
-    "product_url": "https://www.topeet.com/products/itop-4412-pop-som"
+    "product_url": "https://www.topeet.com/products/itop-4412-pop-som",
+    "regular_price_usd": "202.82",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-4412-som",
@@ -662,8 +881,11 @@
     "silicon_family": "Samsung Exynos",
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "SoM",
-    "price_usd_from": "199.77",
-    "product_url": "https://www.topeet.com/products/itop-4412-som"
+    "price_usd_from": "182.54",
+    "product_url": "https://www.topeet.com/products/itop-4412-som",
+    "regular_price_usd": "202.82",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "itop-4418-6818-connector-som",
@@ -672,7 +894,10 @@
     "soc_or_sensor": "S5P4418",
     "form_factor": "SoM",
     "price_usd_from": "151.61",
-    "product_url": "https://www.topeet.com/products/itop-4418-6818-connector-som"
+    "product_url": "https://www.topeet.com/products/itop-4418-6818-connector-som",
+    "regular_price_usd": "168.46",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "16-port-rs485-rs232-ethernet-serial-server",
@@ -681,7 +906,10 @@
     "soc_or_sensor": "",
     "form_factor": "System",
     "price_usd_from": "552.68",
-    "product_url": "https://www.topeet.com/products/16-port-rs485-rs232-ethernet-serial-server"
+    "product_url": "https://www.topeet.com/products/16-port-rs485-rs232-ethernet-serial-server",
+    "regular_price_usd": "614.09",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "4g-industrial-edge-plc-iot-box",
@@ -689,8 +917,11 @@
     "silicon_family": "System-level",
     "soc_or_sensor": "",
     "form_factor": "System",
-    "price_usd_from": "223.1",
-    "product_url": "https://www.topeet.com/products/4g-industrial-edge-plc-iot-box"
+    "price_usd_from": "223.10",
+    "product_url": "https://www.topeet.com/products/4g-industrial-edge-plc-iot-box",
+    "regular_price_usd": "247.89",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "ai-edge-computing-box-video-gateway",
@@ -698,8 +929,11 @@
     "silicon_family": "System-level",
     "soc_or_sensor": "",
     "form_factor": "System",
-    "price_usd_from": "126.76",
-    "product_url": "https://www.topeet.com/products/ai-edge-computing-box-video-gateway"
+    "price_usd_from": "605.41",
+    "product_url": "https://www.topeet.com/products/ai-edge-computing-box-video-gateway",
+    "regular_price_usd": "672.68",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "lingqian-4g-5g-ai-edge-computing-box",
@@ -708,7 +942,10 @@
     "soc_or_sensor": "",
     "form_factor": "System",
     "price_usd_from": "757.52",
-    "product_url": "https://www.topeet.com/products/lingqian-4g-5g-ai-edge-computing-box"
+    "product_url": "https://www.topeet.com/products/lingqian-4g-5g-ai-edge-computing-box",
+    "regular_price_usd": "841.69",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
   },
   {
     "handle": "etop-6ul-mannv10-industrial-pc",
@@ -717,6 +954,21 @@
     "soc_or_sensor": "",
     "form_factor": "System",
     "price_usd_from": "233.24",
-    "product_url": "https://www.topeet.com/products/etop-6ul-mannv10-industrial-pc"
+    "product_url": "https://www.topeet.com/products/etop-6ul-mannv10-industrial-pc",
+    "regular_price_usd": "259.16",
+    "price_type": "sale",
+    "price_checked_on": "2026-12-20"
+  },
+  {
+    "handle": "itop-rk3576-lga-som",
+    "product": "iTOP-RK3576 LGA System on Module",
+    "silicon_family": "Rockchip",
+    "soc_or_sensor": "RK3576",
+    "form_factor": "SoM",
+    "price_usd_from": "237.80",
+    "product_url": "https://www.topeet.com/products/itop-rk3576-lga-som",
+    "regular_price_usd": "270.25",
+    "price_type": "from",
+    "price_checked_on": "2026-12-20"
   }
 ]
