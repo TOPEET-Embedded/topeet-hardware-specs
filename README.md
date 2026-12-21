@@ -43,6 +43,8 @@ The daily check compares eight storefront categories by canonical URL and handle
 
 The 2026-12-20 snapshot adds the [RK3576 LGA module](https://www.topeet.com/products/itop-rk3576-lga-som) and separates advertised and regular prices. Earlier snapshots mixed these amounts. Use caution when comparing historical data.
 
+The 2026-12-21 check covers all 81 unique listings: [RK3562 SBC](https://www.topeet.com/products/itop-rk3562-sbc) now starts at USD 173.92 (regular USD 197.75); the [7-inch HMI panel](https://www.topeet.com/products/7-inch-capacitive-hmi-panel-non-4g) starts at USD 299.15 (regular USD 332.39). Counts are unchanged.
+
 ## License
 
 Data is available under [CC BY 4.0](LICENSE.txt). Credit [TOPEET](https://www.topeet.com) and indicate changes.

@@ -188,8 +188,8 @@
     "price_usd_from": "299.15",
     "product_url": "https://www.topeet.com/products/7-inch-capacitive-hmi-panel-non-4g",
     "regular_price_usd": "332.39",
-    "price_type": "sale",
-    "price_checked_on": "2026-12-20"
+    "price_type": "from",
+    "price_checked_on": "2026-12-21"
   },
   {
     "handle": "7-inch-capacitive-hmi-panel",
@@ -461,11 +461,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3562",
     "form_factor": "SBC",
-    "price_usd_from": "197.75",
+    "price_usd_from": "173.92",
     "product_url": "https://www.topeet.com/products/itop-rk3562-sbc",
-    "regular_price_usd": "219.72",
+    "regular_price_usd": "197.75",
     "price_type": "from",
-    "price_checked_on": "2026-12-20"
+    "price_checked_on": "2026-12-21"
   },
   {
     "handle": "itop-rk3568-sbc",
