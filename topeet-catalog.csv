@@ -10,7 +10,7 @@ usb-to-rs232-adapter,USB to RS-232 Adapter,Accessory,,Module / accessory,4.56,ht
 zigbee-module,Zigbee Module,Accessory,,Module / accessory,60.85,https://www.topeet.com/products/zigbee-module,67.61,sale,2026-12-20
 camera-wifi-bluetooth-extender-board,Camera / Wi-Fi / Bluetooth Extender Board,Accessory,,Module / accessory,2.54,https://www.topeet.com/products/camera-wifi-bluetooth-extender-board,2.82,sale,2026-12-20
 10-1-inch-capacitive-hmi-panel,10.1-inch Capacitive HMI Panel,Display,,Display / HMI,342.25,https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel,380.28,from,2026-12-20
-10-1-inch-capacitive-hmi-panel-gps,"10.1-inch Capacitive HMI Panel, GPS",Display,,Display / HMI,425.92,https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel-gps,473.24,sale,2026-12-20
+10-1-inch-capacitive-hmi-panel-gps,"10.1-inch Capacitive HMI Panel, GPS",Display,,Display / HMI,425.92,https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel-gps,473.24,from,2026-12-21
 10-1-inch-display-1024x600-metal,"10.1-inch Display, 1024×600, Metal Frame",Display,,Display / HMI,100.90,https://www.topeet.com/products/10-1-inch-display-1024x600-metal,112.11,from,2026-12-20
 10-1-inch-lvds-display-1280x800,"10.1-inch LVDS Display, 1280×800, for RK3568 / RK3588",Display,RK3588,Display / HMI,134.37,https://www.topeet.com/products/10-1-inch-lvds-display-1280x800,149.30,sale,2026-12-20
 5-inch-rgb-capacitive-display-800x480,"5-inch RGB Capacitive Display, 800×480",Display,,Display / HMI,65.92,https://www.topeet.com/products/5-inch-rgb-capacitive-display-800x480,73.24,sale,2026-12-20
@@ -41,7 +41,7 @@ itop-rk3562-sbc,iTOP-RK3562 Single Board Computer,Rockchip,RK3562,SBC,173.92,htt
 itop-rk3568-sbc,iTOP-RK3568 Single Board Computer,Rockchip,RK3568,SBC,202.31,https://www.topeet.com/products/itop-rk3568-sbc,238.06,from,2026-12-20
 itop-rk3568-sbc-4g,iTOP-RK3568 Single Board Computer with 4G Module,Rockchip,RK3568,SBC,241.10,https://www.topeet.com/products/itop-rk3568-sbc-4g,283.69,from,2026-12-20
 itop-rk3568-sbc-5g,iTOP-RK3568 Single Board Computer with 5G Module,Rockchip,RK3568,SBC,285.21,https://www.topeet.com/products/itop-rk3568-sbc-5g,335.66,from,2026-12-20
-itop-rk3568-stamp-hole-sbc,iTOP-RK3568 Stamp-Hole Single Board Computer,Rockchip,RK3568,SBC,328.06,https://www.topeet.com/products/itop-rk3568-stamp-hole-sbc,364.51,from,2026-12-20
+itop-rk3568-stamp-hole-sbc,iTOP-RK3568 Stamp-Hole Single Board Computer,Rockchip,RK3568,SBC,278.62,https://www.topeet.com/products/itop-rk3568-stamp-hole-sbc,328.06,from,2026-12-21
 itop-rk3576-mini-sbc,iTOP-RK3576 Mini Single Board Computer,Rockchip,RK3576,SBC,273.80,https://www.topeet.com/products/itop-rk3576-mini-sbc,304.22,from,2026-12-20
 itop-rk3576-sbc,iTOP-RK3576 Single Board Computer,Rockchip,RK3576,SBC,323.49,https://www.topeet.com/products/itop-rk3576-sbc,367.61,from,2026-12-20
 itop-rk3588-sbc,iTOP-RK3588 Single Board Computer,Rockchip,RK3588,SBC,405.13,https://www.topeet.com/products/itop-rk3588-sbc,460.39,from,2026-12-20
@@ -72,11 +72,11 @@ itop-4412-sbc,iTOP-4412 Elite Single Board Computer,Samsung Exynos,Exynos 4412,S
 itop-6818-sbc,iTOP-6818 Single Board Computer,Samsung Exynos,S5P6818,SBC,223.10,https://www.topeet.com/products/itop-6818-sbc,247.89,from,2026-12-20
 s5p4418-s5p6818-stamp-hole-som,S5P4418 / S5P6818 Stamp-Hole SoM,Samsung Exynos,S5P4418,SoM,151.61,https://www.topeet.com/products/s5p4418-s5p6818-stamp-hole-som,168.46,from,2026-12-20
 itop-4412-pop-som,iTOP-4412 POP SoM,Samsung Exynos,Exynos 4412,SoM,182.54,https://www.topeet.com/products/itop-4412-pop-som,202.82,sale,2026-12-20
-itop-4412-som,iTOP-4412 SoM,Samsung Exynos,Exynos 4412,SoM,182.54,https://www.topeet.com/products/itop-4412-som,202.82,from,2026-12-20
+itop-4412-som,iTOP-4412 SCP SoM,Samsung Exynos,Exynos 4412,SoM,199.77,https://www.topeet.com/products/itop-4412-som,221.97,from,2026-12-21
 itop-4418-6818-connector-som,iTOP-4418 / 6818 Connector SoM,Samsung Exynos,S5P4418,SoM,151.61,https://www.topeet.com/products/itop-4418-6818-connector-som,168.46,from,2026-12-20
 16-port-rs485-rs232-ethernet-serial-server,16-port RS-485 / RS-232 to Ethernet Serial Server,System-level,,System,552.68,https://www.topeet.com/products/16-port-rs485-rs232-ethernet-serial-server,614.09,sale,2026-12-20
 4g-industrial-edge-plc-iot-box,4G Industrial Edge Computing / PLC IoT Box,System-level,,System,223.10,https://www.topeet.com/products/4g-industrial-edge-plc-iot-box,247.89,sale,2026-12-20
 ai-edge-computing-box-video-gateway,AI Edge Computing Box / Multi-channel Video Gateway,System-level,,System,605.41,https://www.topeet.com/products/ai-edge-computing-box-video-gateway,672.68,from,2026-12-20
 lingqian-4g-5g-ai-edge-computing-box,Lingqian 4G/5G AI Edge Computing Box,System-level,,System,757.52,https://www.topeet.com/products/lingqian-4g-5g-ai-edge-computing-box,841.69,sale,2026-12-20
-etop-6ul-mannv10-industrial-pc,eTOP 6UL-MANNV10 Embedded Industrial PC / DTU,System-level,,System,233.24,https://www.topeet.com/products/etop-6ul-mannv10-industrial-pc,259.16,sale,2026-12-20
+etop-6ul-mannv10-industrial-pc,eTOP 6UL-MANNV10 Embedded Industrial PC / DTU,System-level,,System,233.24,https://www.topeet.com/products/etop-6ul-mannv10-industrial-pc,259.16,from,2026-12-21
 itop-rk3576-lga-som,iTOP-RK3576 LGA System on Module,Rockchip,RK3576,SoM,237.80,https://www.topeet.com/products/itop-rk3576-lga-som,270.25,from,2026-12-20
