@@ -140,8 +140,8 @@
     "price_usd_from": "425.92",
     "product_url": "https://www.topeet.com/products/10-1-inch-capacitive-hmi-panel-gps",
     "regular_price_usd": "473.24",
-    "price_type": "sale",
-    "price_checked_on": "2026-12-20"
+    "price_type": "from",
+    "price_checked_on": "2026-12-21"
   },
   {
     "handle": "10-1-inch-display-1024x600-metal",
@@ -509,11 +509,11 @@
     "silicon_family": "Rockchip",
     "soc_or_sensor": "RK3568",
     "form_factor": "SBC",
-    "price_usd_from": "328.06",
+    "price_usd_from": "278.62",
     "product_url": "https://www.topeet.com/products/itop-rk3568-stamp-hole-sbc",
-    "regular_price_usd": "364.51",
+    "regular_price_usd": "328.06",
     "price_type": "from",
-    "price_checked_on": "2026-12-20"
+    "price_checked_on": "2026-12-21"
   },
   {
     "handle": "itop-rk3576-mini-sbc",
@@ -877,15 +877,15 @@
   },
   {
     "handle": "itop-4412-som",
-    "product": "iTOP-4412 SoM",
+    "product": "iTOP-4412 SCP SoM",
     "silicon_family": "Samsung Exynos",
     "soc_or_sensor": "Exynos 4412",
     "form_factor": "SoM",
-    "price_usd_from": "182.54",
+    "price_usd_from": "199.77",
     "product_url": "https://www.topeet.com/products/itop-4412-som",
-    "regular_price_usd": "202.82",
+    "regular_price_usd": "221.97",
     "price_type": "from",
-    "price_checked_on": "2026-12-20"
+    "price_checked_on": "2026-12-21"
   },
   {
     "handle": "itop-4418-6818-connector-som",
@@ -956,8 +956,8 @@
     "price_usd_from": "233.24",
     "product_url": "https://www.topeet.com/products/etop-6ul-mannv10-industrial-pc",
     "regular_price_usd": "259.16",
-    "price_type": "sale",
-    "price_checked_on": "2026-12-20"
+    "price_type": "from",
+    "price_checked_on": "2026-12-21"
   },
   {
     "handle": "itop-rk3576-lga-som",
